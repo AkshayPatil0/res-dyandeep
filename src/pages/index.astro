@@ -50,6 +50,39 @@ const highlights = [
     description: "Conveniently situated on Ainapur Road, near Mangasuli Bus Stand.",
   },
 ];
+
+const galleryImages = [
+  {
+    src: "/images/gallery/assembly-flag-hoisting.jpg",
+    alt: "Flag hoisting and national day assembly at Dnyandeep Vidyalaya Mangasuli",
+    title: "Flag Hoisting & Morning Assembly",
+  },
+  {
+    src: "/images/gallery/assembly-formation.jpg",
+    alt: "Students gathered in house-wise formation in the school courtyard",
+    title: "House-wise Student Formation",
+  },
+  {
+    src: "/images/gallery/sports-day-winners.jpg",
+    alt: "Annual Sports Day podium winners with teachers and trophies",
+    title: "Annual Sports Day Champions",
+  },
+  {
+    src: "/images/gallery/certificate-distribution.jpg",
+    alt: "Students receiving certificates on stage with faculty and guests",
+    title: "Student Felicitation & Awards",
+  },
+  {
+    src: "/images/gallery/staff-campus.jpg",
+    alt: "Dnyandeep Vidyalaya teaching staff group photo on campus",
+    title: "Dedicated Teaching Faculty",
+  },
+  {
+    src: "/images/gallery/campus-aerial.jpg",
+    alt: "Aerial architectural view of Dnyandeep Vidyalaya Mangasuli campus",
+    title: "Aerial Campus Masterplan",
+  },
+];
 ---
 
 <Layout>
@@ -57,39 +90,39 @@ const highlights = [
   <section
     id="home"
     style="background-image: url('/images/hero1.jpeg');"
-    class="bg-cover bg-center bg-no-repeat relative min-h-[90vh] flex items-center justify-center text-white text-center py-24 px-6"
+    class="bg-cover bg-center bg-no-repeat relative min-h-[68vh] sm:min-h-[80vh] lg:min-h-[90vh] flex items-center justify-center text-white text-center py-12 sm:py-20 lg:py-24 px-4 sm:px-6"
   >
     <div class="absolute inset-0 bg-slate-950/70"></div>
-    <div class="relative z-10 max-w-4xl mx-auto space-y-6">
+    <div class="relative z-10 max-w-4xl mx-auto space-y-4 sm:space-y-6">
       
       <!-- Trust Badge -->
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-yellow-300 text-xs md:text-sm font-semibold tracking-wide uppercase">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-yellow-300 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wide uppercase">
         <span>Radhanand Education Society's</span>
       </div>
 
-      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-white drop-shadow-md">
+      <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-white drop-shadow-md">
         Dnyandeep Vidyalaya Mangasuli
       </h1>
 
-      <p class="text-xl md:text-2xl font-light text-blue-100 max-w-2xl mx-auto drop-shadow">
+      <p class="text-lg sm:text-xl md:text-2xl font-light text-blue-100 max-w-2xl mx-auto drop-shadow">
         Nurturing Minds, Building Futures
       </p>
 
-      <p class="text-sm md:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
+      <p class="text-xs sm:text-sm md:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
         Committed to providing high-quality, value-based CBSE education under the visionary guidance of <strong class="text-white font-semibold">Shri Dr. Yuvraj Patil</strong>. Empowering students in Mangsuli, Taluka Kagwad, and Belagavi district.
       </p>
 
       <!-- Action Buttons -->
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-2 sm:pt-4">
         <a
           href="#admissions"
-          class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 px-8 rounded-full shadow-lg shadow-blue-900/50 transition duration-300 transform hover:scale-105 text-sm md:text-base"
+          class="w-full sm:w-auto bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-6 sm:py-3.5 sm:px-8 rounded-full shadow-lg shadow-blue-900/50 transition duration-300 transform hover:scale-105 text-sm md:text-base"
         >
           Admissions Open
         </a>
         <a
           href="/about"
-          class="bg-white/15 hover:bg-white/25 text-white border border-white/40 font-semibold py-3.5 px-8 rounded-full backdrop-blur-sm transition duration-300 transform hover:scale-105 text-sm md:text-base"
+          class="w-full sm:w-auto bg-white/15 hover:bg-white/25 text-white border border-white/40 font-semibold py-3 px-6 sm:py-3.5 sm:px-8 rounded-full backdrop-blur-sm transition duration-300 transform hover:scale-105 text-sm md:text-base"
         >
           About Our School
         </a>
@@ -236,6 +269,41 @@ const highlights = [
                 <span>Program Details</span>
                 <span class="transform group-hover:translate-x-1 transition-transform">&rarr;</span>
               </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Life & Events Gallery Section -->
+  <section id="gallery" class="py-16 bg-white border-t border-gray-100">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+          Life at Dnyandeep
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-blue-700 mt-3 mb-4">
+          Campus Life &amp; Celebrations
+        </h2>
+        <p class="text-gray-600 text-sm md:text-base">
+          Glimpses of our morning assemblies, annual sports meet, student achievements, and dedicated faculty.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {galleryImages.map((img) => (
+          <div class="group bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 shadow-xs hover:shadow-lg transition-all duration-300">
+            <div class="aspect-video overflow-hidden bg-slate-100">
+              <img
+                src={img.src}
+                alt={img.alt}
+                loading="lazy"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="px-4 py-3">
+              <h3 class="text-sm font-semibold text-slate-800">{img.title}</h3>
             </div>
           </div>
         ))}

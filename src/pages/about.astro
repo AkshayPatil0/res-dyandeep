@@ -78,6 +78,40 @@ const campusFeatures = [
     badge: "Accessibility",
   },
 ];
+
+const campusHighlights = [
+  {
+    src: "/images/gallery/staff-auditorium.jpg",
+    alt: "Dnyandeep Vidyalaya faculty and management team in the auditorium",
+    caption: "Faculty & Management Team",
+  },
+  {
+    src: "/images/gallery/staff-campus.jpg",
+    alt: "Teaching staff group photo on the school campus",
+    caption: "Our Teaching Staff",
+  },
+  {
+    src: "/images/gallery/campus-aerial.jpg",
+    alt: "Aerial architectural view of the school building and courtyard",
+    caption: "Aerial Campus View",
+  },
+  {
+    src: "/images/gallery/sports-day-setup.jpg",
+    alt: "Annual Sports Day stage, house flags, and trophy table",
+    caption: "Annual Sports Meet",
+  },
+  {
+    src: "/images/gallery/sports-day-girls-podium.jpg",
+    alt: "Students receiving medals and certificates on the Sports Day podium",
+    caption: "Sports Podium Winners",
+    fit: "object-contain",
+  },
+  {
+    src: "/images/gallery/certificate-distribution.jpg",
+    alt: "Certificate distribution ceremony for meritorious students",
+    caption: "Academic & Cultural Felicitation",
+  },
+];
 ---
 
 <Layout>
@@ -225,6 +259,41 @@ const campusFeatures = [
             <p class="text-gray-600 text-sm leading-relaxed">
               {feat.description}
             </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Faculty & Campus Highlights Section -->
+  <section class="py-16 bg-slate-50 border-t border-slate-200">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-white px-3 py-1 rounded-full border border-blue-200">
+          Community &amp; Events
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+          Our Faculty &amp; Campus Life
+        </h2>
+        <p class="text-gray-600 text-sm md:text-base">
+          Meet the educators shaping young minds and see moments from our campus celebrations and athletic events.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {campusHighlights.map((item) => (
+          <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-xs hover:shadow-md transition-all duration-300 group">
+            <div class="aspect-video overflow-hidden bg-slate-100">
+              <img
+                src={item.src}
+                alt={item.alt}
+                loading="lazy"
+                class={`w-full h-full ${item.fit || "object-cover object-center"} transform group-hover:scale-105 transition-transform duration-500`}
+              />
+            </div>
+            <div class="px-4 py-3">
+              <p class="text-sm font-semibold text-slate-800">{item.caption}</p>
+            </div>
           </div>
         ))}
       </div>
