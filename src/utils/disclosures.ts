@@ -156,9 +156,9 @@ export const CLASS_X_RESULTS: BoardResultRow[] = [
 export const STAFF_DETAILS: StaffItem[] = [
   { role: "Principal", details: "Dr. BARKHA RASHID SAYYAD (M.A. B.Ed. Ph.D. (NET))", docPath: null },
   { role: "Total Number of Teachers", details: "22", docPath: "/disclosures/teaching-staff-details.pdf" },
-  { role: "PGT", details: "5", docPath: "/disclosures/teaching-staff-pgt.pdf" },
+  { role: "PGT", details: "6", docPath: "/disclosures/teaching-staff-pgt.pdf" },
   { role: "TGT", details: "7", docPath: "/disclosures/teaching-staff-tgt.pdf" },
-  { role: "PRT", details: "5", docPath: null },
+  { role: "PRT", details: "6", docPath: null },
   { role: "NTTC", details: "3", docPath: "/disclosures/teaching-staff-nttc.pdf" },
   { role: "Teachers Section Ratio", details: "14:1", docPath: null },
   { role: "Details of Special Educator", details: "Mrs. Rupali Santosh Butale", docPath: null },
@@ -170,7 +170,7 @@ export const STAFF_DETAILS: StaffItem[] = [
  */
 export const INFRASTRUCTURE_DETAILS: InfrastructureItem[] = [
   { slNo: 1, label: "Total Campus Area of the School (in Sq. Mtr.)", details: "6072 Sq. Mtr." },
-  { slNo: 2, label: "Number and Size of Classrooms (in Sq. Mtr.)", details: "21 (47 Sq. Mtr.)" },
+  { slNo: 2, label: "Number and Size of Classrooms (in Sq. Mtr.)", details: "13 (8 + 3 + 2 Additional, 47 Sq. Mtr. each)" },
   {
     slNo: 3,
     label: "Number and Size of Laboratories, including Computer Labs (in Sq. Mtr.)",
@@ -180,7 +180,7 @@ export const INFRASTRUCTURE_DETAILS: InfrastructureItem[] = [
   { slNo: 5, label: "Internet Facility (Yes / No)", details: "Yes" },
   { slNo: 6, label: "Number of Girls' Toilets", details: "Urinal: 27, Toilet: 10" },
   { slNo: 7, label: "Number of Boys' Toilets", details: "Urinal: 27, Toilet: 10" },
-  { slNo: 8, label: "Number of CWSN Toilets", details: null },
+  { slNo: 8, label: "Number of CWSN Toilets", details: "4 (Ground Floor: Girls 1, Boys 1; First Floor: Girls 1, Boys 1)" },
 ];
 
 /**

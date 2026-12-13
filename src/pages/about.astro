@@ -1,45 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
-const values = [
-  {
-    title: "Academic Excellence",
-    icon: "M12 14l9-5-9-5-9 5 9 5z M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z",
-    description:
-      "Upholding rigorous learning standards and fostering curiosity, critical thinking, and scholarly achievement.",
-  },
-  {
-    title: "Moral Integrity",
-    icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",
-    description:
-      "Instilling honesty, humility, respect, and sound ethical principles in every student from their formative years.",
-  },
-  {
-    title: "Innovation & Inquiry",
-    icon: "M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z",
-    description:
-      "Encouraging students to question, innovate, problem-solve, and embrace scientific curiosity and technological literacy.",
-  },
-  {
-    title: "Holistic Development",
-    icon: "M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z",
-    description:
-      "Balancing intellectual growth with sports, performing arts, physical health, and emotional well-being.",
-  },
-  {
-    title: "Inclusive Community",
-    icon: "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z",
-    description:
-      "Cultivating an empathetic, respectful, and supportive rural-urban learning ecosystem welcoming every child.",
-  },
-  {
-    title: "Responsible Citizenship",
-    icon: "M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z",
-    description:
-      "Preparing disciplined, socially aware students dedicated to the progress of the nation and the global society.",
-  },
-];
-
 const campusFeatures = [
   {
     title: "Modern Classrooms",
@@ -112,6 +73,26 @@ const campusHighlights = [
     caption: "Academic & Cultural Felicitation",
   },
 ];
+
+const visionPoints = [
+  "Quality education builds strong foundations in languages, mathematics, science and every field of knowledge.",
+  "Modern technology and computers prepare students for the challenges of tomorrow.",
+  "Scientific thinking and innovation encourage curiosity, creativity and problem-solving.",
+  "Sports and physical education develop discipline, teamwork, leadership and a healthy body.",
+  "Equal opportunities ensure that no child is left behind because of financial or social circumstances.",
+  "Moral values and discipline develop honesty, kindness, respect, patriotism and responsibility.",
+  "English communication and practical knowledge give rural students confidence to face the world.",
+];
+
+const missionPoints = [
+  "Providing CBSE-based quality education with strong conceptual understanding rather than rote memorisation.",
+  "Ensuring that every student develops essential reading, writing, communication and mathematical skills.",
+  "Bringing modern laboratories, computer education, digital classrooms, sports facilities and scientific learning into the rural environment.",
+  "Identifying and nurturing the unique talents of every child.",
+  "Creating an atmosphere where children learn without fear, question without hesitation and grow with confidence.",
+  "Making education accessible and meaningful for children from ordinary and economically weaker families.",
+  "Developing responsible citizens who contribute positively to their families, society and nation.",
+];
 ---
 
 <Layout>
@@ -134,75 +115,267 @@ const campusHighlights = [
     </div>
   </section>
 
-  <!-- About Section featuring the proposed campus building -->
-  <section id="about" class="py-16 lg:py-20 bg-white">
+  <!-- The Dream Behind Our Institution -->
+  <section id="dream" class="py-16 lg:py-20 bg-slate-50 border-t border-slate-200">
     <div class="container mx-auto px-6">
-      <div class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
-        
-        <!-- Left: Campus Building Image Card -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 px-3 py-1 rounded-full border border-amber-200">
+          Our Aim, Vision and Mission
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-3">
+          The Dream Behind Our Institution
+        </h2>
+        <p class="text-primary font-semibold text-base md:text-lg">
+          Lighting the Lamp of Knowledge &ndash; Building the Future of Rural India
+        </p>
+      </div>
+
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-14">
         <div class="lg:w-1/2 w-full">
-          <div class="rounded-2xl overflow-hidden shadow-2xl border border-gray-200 group">
+          <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white">
             <img
-              src="/images/school-campus-building.png"
-              alt="Dnyandeep Vidyalaya Mangasuli Campus Building"
-              class="w-full h-auto object-cover transform group-hover:scale-[1.02] transition-transform duration-500"
+              src="/images/rural-classroom.jpg"
+              alt="Smiling rural school students learning together in a bright classroom"
+              loading="lazy"
+              class="w-full h-auto object-cover"
             />
           </div>
         </div>
 
-        <!-- Right: Narrative Description with Proper Name -->
-        <div class="lg:w-1/2 w-full text-gray-700 leading-relaxed space-y-5">
-          <div class="inline-block">
-            <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
-              Our Heritage & Vision
+        <div class="lg:w-1/2 w-full space-y-5 text-gray-700 leading-relaxed">
+          <p class="text-base">
+            <strong class="text-gray-900 font-semibold">Radhanand Education Society, Mangasuli</strong>, was established with the blessings, inspiration and cherished wishes of <strong class="text-primary font-semibold">Late Shri Anandrao Patil</strong>, a proud son of our soil who served the Indian Army with dedication, discipline and honour for 38 years.
+          </p>
+          <p class="text-base">
+            Throughout his distinguished service to our nation, he carried a dream in his heart: to bring quality education to the children of his own village and surrounding rural communities.
+          </p>
+          <p class="text-base">
+            During the final moments of his life, on his hospital bed at Southern Command Hospital, Pune, he expressed a heartfelt wish and made a promise to his family:
+          </p>
+
+          <blockquote class="bg-white border-l-4 border-primary p-5 rounded-r-xl shadow-xs text-gray-800 italic text-base leading-relaxed">
+            &ldquo;Build a good school in my village. Give our village children the educational opportunities, facilities and platform they deserve. Let them grow, compete with the world and make our village proud.&rdquo;
+          </blockquote>
+
+          <p class="text-base">
+            His family accepted this wish not simply as a responsibility, but as a sacred promise to fulfil his dream.
+          </p>
+          <p class="text-base font-semibold text-primary">
+            Today, Dnyandeep Vidyalaya stands as a living symbol of that promise.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Aim, Vision & Mission -->
+  <section id="vision-mission" class="py-16 lg:py-20 bg-white border-t border-slate-200">
+    <div class="container mx-auto px-6 space-y-14">
+      <!-- Our Aim -->
+      <div class="max-w-4xl mx-auto bg-gradient-to-br from-blue-50 via-white to-indigo-50/70 rounded-2xl p-8 md:p-10 border border-blue-100 shadow-sm">
+        <div class="inline-block mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-100/80 px-3 py-1 rounded-full">
+            Our Aim
+          </span>
+        </div>
+        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-5">
+          Quality Education Without Boundaries
+        </h3>
+        <div class="space-y-4 text-gray-700 text-base leading-relaxed">
+          <p>
+            Our aim is to provide every child, irrespective of their family background, financial circumstances or place of birth, an opportunity to receive quality education, discover their talents and achieve their fullest potential.
+          </p>
+          <p>
+            We strongly believe that talent is not limited to cities, intelligence is not determined by wealth, and opportunities should not be restricted by geography.
+          </p>
+          <p>
+            A child from a small village deserves the same quality of education, modern facilities, scientific knowledge, technological exposure and opportunities as a child studying in a metropolitan city.
+          </p>
+          <p class="font-medium text-gray-900">
+            We want our students to compete not only at the district or state level, but also at the national and international levels.
+          </p>
+        </div>
+      </div>
+
+      <!-- Vision & Mission Two-Column Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Our Vision -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 shadow-xs flex flex-col">
+          <div class="mb-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-100/80 px-3 py-1 rounded-full">
+              Our Vision
             </span>
+            <h3 class="text-2xl font-bold text-gray-900 mt-3 mb-3">
+              Transforming Rural Education
+            </h3>
+            <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+              To transform rural education by creating a modern, inclusive and inspiring learning environment where every child can dream big, think independently, develop confidence and become a responsible global citizen.
+            </p>
           </div>
-
-          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
-            Empowering Rural Students with High-Quality Education
-          </h2>
-
-          <p class="text-base text-gray-700 leading-relaxed">
-            <strong class="text-primary font-semibold">Dnyandeep Vidyalaya Mangasuli</strong>, run under the visionary patronage of <strong class="text-gray-900 font-semibold">Radhanand Education Society</strong> and the leadership of <strong class="text-gray-900 font-semibold">Shri Dr. Yuvaraj Patil</strong>, is committed to delivering holistic, value-based education in the Kagwad taluka and Belagavi district of Karnataka.
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            We envision a school where:
           </p>
+          <ul class="space-y-3 text-sm text-gray-700 leading-relaxed">
+            {visionPoints.map((point) => (
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-blue-600 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
 
-          <p class="text-base text-gray-700 leading-relaxed">
-            Our mission is to ensure that children in rural and semi-urban communities receive schooling on par with premier urban institutions. By combining the comprehensive CBSE curriculum framework with state-of-the-art facilities, we foster an atmosphere where students are encouraged to explore, innovate, and develop a lifelong love for learning.
+        <!-- Our Mission -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200 shadow-xs flex flex-col">
+          <div class="mb-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100/80 px-3 py-1 rounded-full">
+              Our Mission
+            </span>
+            <h3 class="text-2xl font-bold text-gray-900 mt-3 mb-3">
+              Our Core Commitments
+            </h3>
+            <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+              We are committed to building an empowering, fearless, and modern learning ecosystem for every student:
+            </p>
+          </div>
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            We are committed to:
           </p>
+          <ul class="space-y-3 text-sm text-gray-700 leading-relaxed">
+            {missionPoints.map((point) => (
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-primary shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-          <p class="text-base text-gray-700 leading-relaxed">
-            Guided by dedicated educators and rooted in Indian values, Dnyandeep Vidyalaya Mangasuli prepares students to excel academically, face modern challenges with confidence, and emerge as responsible leaders of our society.
-          </p>
-
-          <!-- Quick Highlights Pills -->
-          <div class="pt-2 grid grid-cols-2 gap-3 text-xs font-medium text-gray-800">
-            <div class="flex items-center gap-2 p-2.5 rounded-lg bg-blue-50/70 border border-blue-100">
-              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-              </svg>
-              <span>CBSE Pattern Curriculum</span>
-            </div>
-            <div class="flex items-center gap-2 p-2.5 rounded-lg bg-blue-50/70 border border-blue-100">
-              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-              </svg>
-              <span>Visionary Leadership</span>
-            </div>
-            <div class="flex items-center gap-2 p-2.5 rounded-lg bg-blue-50/70 border border-blue-100">
-              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-              </svg>
-              <span>Holistic Child Growth</span>
-            </div>
-            <div class="flex items-center gap-2 p-2.5 rounded-lg bg-blue-50/70 border border-blue-100">
-              <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-              </svg>
-              <span>Prime Highway Access</span>
-            </div>
+  <!-- Our Belief & Commitment to Rural Children -->
+  <section id="belief-commitment" class="py-16 lg:py-20 bg-slate-50 border-t border-slate-200">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-14">
+        <div class="lg:w-1/2 w-full">
+          <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white">
+            <img
+              src="/images/lighting-lamp-of-knowledge.jpg"
+              alt="Students lighting candles together, symbolizing the lamp of knowledge"
+              loading="lazy"
+              class="w-full h-auto object-cover"
+            />
           </div>
         </div>
 
+        <div class="lg:w-1/2 w-full space-y-8 text-gray-700 leading-relaxed">
+          <!-- Belief -->
+          <div class="space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+              Our Belief
+            </span>
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-900">
+              Education Beyond Literacy
+            </h3>
+            <p class="text-base">
+              We do not believe that education is merely the ability to read and write, pass examinations, collect certificates or obtain degrees.
+            </p>
+            <p class="text-base">
+              True education is the ability to think, understand, question, create, distinguish between right and wrong, respect others and live with dignity.
+            </p>
+            <p class="text-base">
+              We want our students to become not only successful professionals, but also good human beings.
+            </p>
+            <p class="text-base font-medium text-gray-900">
+              An educated child should bring happiness to their family, strength to their village, pride to their country and hope to humanity.
+            </p>
+          </div>
+
+          <!-- Commitment -->
+          <div class="space-y-3 pt-4 border-t border-slate-200">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 px-3 py-1 rounded-full border border-amber-200">
+              Our Commitment
+            </span>
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-900">
+              Our Commitment to Rural Children
+            </h3>
+            <p class="text-base">
+              For too long, many talented rural children have missed opportunities because they lacked access to proper educational facilities, modern technology, guidance and exposure. We want to change this reality.
+            </p>
+            <p class="text-base">
+              We do not want any child from our village to look back in life and say:
+            </p>
+            <blockquote class="bg-white border-l-4 border-amber-500 p-4 rounded-r-xl shadow-xs text-gray-800 italic text-base">
+              &ldquo;I had the talent and the dreams, but I never received the right platform.&rdquo;
+            </blockquote>
+            <p class="text-base">
+              Our school is our effort to ensure that every child gets that platform. We may be situated in a village, but our dreams are not limited by village boundaries. We will bring the world closer to our children through knowledge, technology, science, sports and values.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A Promise That Must Live Forever & Our Motto -->
+  <section id="promise-motto" class="py-16 lg:py-20 bg-white border-t border-slate-200">
+    <div class="container mx-auto px-6 max-w-5xl space-y-12">
+      <div class="text-center max-w-3xl mx-auto space-y-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-primary bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+          Our Sacred Pledge
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+          A Promise That Must Live Forever
+        </h2>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-4 text-gray-700 text-base leading-relaxed text-center">
+        <p>
+          The founder&rsquo;s dream was born out of a lifetime of service to the nation. His 38 years in the Indian Army taught us the values of discipline, dedication, courage, sacrifice and commitment.
+        </p>
+        <p class="font-medium text-gray-900">
+          His final wish became our responsibility. His dream became our mission. His sacrifice became our inspiration.
+        </p>
+        <p>
+          We, the family and members of Radhanand Education Society, pledge to carry this vision forward with honesty, dedication and determination. We may not be able to change the entire world in one day, but we can change the future of one child at a time.
+        </p>
+        <p>
+          We want every child who enters Dnyandeep Vidyalaya to carry a light of knowledge that will brighten their family, their village and ultimately our nation.
+        </p>
+        <p class="font-semibold text-primary">
+          Let no talent remain hidden. Let no dream remain unfulfilled because of a lack of opportunity. Let no child be deprived of quality education because they were born in a village.
+        </p>
+      </div>
+
+      <!-- Motto Banner -->
+      <div class="bg-gradient-to-br from-blue-900 via-primary to-indigo-900 text-white rounded-3xl p-8 md:p-12 text-center shadow-xl relative overflow-hidden">
+        <div class="relative z-10 space-y-4 max-w-3xl mx-auto">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-yellow-300 bg-white/10 px-3 py-1 rounded-full border border-white/20">
+            Our Motto
+          </span>
+          <h3 class="text-2xl md:text-4xl font-extrabold tracking-wide text-white">
+            &ldquo;FROM VILLAGE ROOTS TO GLOBAL HEIGHTS&rdquo;
+          </h3>
+          <p class="text-lg md:text-xl text-yellow-200 font-medium italic">
+            &ldquo;Every Child Deserves a Chance. Every Talent Deserves a Platform.&rdquo;
+          </p>
+          <div class="pt-4 border-t border-white/20 space-y-1">
+            <p class="text-base md:text-lg font-bold tracking-wider uppercase text-white">
+              Dnyandeep Vidyalaya
+            </p>
+            <p class="text-sm md:text-base text-blue-100">
+              Lighting Young Minds, Building Bright Futures.
+            </p>
+            <p class="text-xs md:text-sm text-blue-200/90 pt-2">
+              In Loving Memory of Late Shri Anandrao Patil &ndash; A Soldier Who Dreamed of Educating His Village.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -269,38 +442,6 @@ const campusHighlights = [
             <div class="px-4 py-3">
               <p class="text-sm font-semibold text-slate-800">{item.caption}</p>
             </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- Core Values Section -->
-  <section class="py-16 bg-blue-50/60 border-t border-blue-100">
-    <div class="container mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl md:text-4xl font-bold text-blue-700 mb-3">
-          Our Core Values
-        </h2>
-        <p class="text-gray-600 text-sm md:text-base">
-          Guiding principles that define our educational philosophy and daily student life.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {values.map((value) => (
-          <div class="bg-white p-7 rounded-xl shadow-md hover:shadow-xl border border-blue-100/80 transition-all duration-300 transform hover:-translate-y-1">
-            <div class="w-12 h-12 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center mb-4">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={value.icon} />
-              </svg>
-            </div>
-            <h4 class="text-xl font-bold text-primary mb-2">
-              {value.title}
-            </h4>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              {value.description}
-            </p>
           </div>
         ))}
       </div>
