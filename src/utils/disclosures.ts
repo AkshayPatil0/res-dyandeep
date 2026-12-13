@@ -61,7 +61,7 @@ export const GENERAL_INFO: GeneralInfoItem[] = [
       "AINAPUR ROAD, A/P MANGASULI, TAL: KAGWAD, DIST: BELAGAVI, KARNATAKA - 591234",
   },
   { slNo: 5, label: "Principal Name", value: "Dr. BARKHA RASHID SAYYAD" },
-  { slNo: 6, label: "Principal Qualification", value: "M.A. B.Ed. P.hD. (NET)" },
+  { slNo: 6, label: "Principal Qualification", value: "M.A. B.Ed. Ph.D. (NET)" },
   { slNo: 7, label: "School Email ID", value: "dnyandeepvidyalaya392@gmail.com" },
   { slNo: 8, label: "Contact Details", value: "9343827152, 8637761962, 7676876770" },
 ];
@@ -109,7 +109,7 @@ export const DOCUMENTS_INFO: DocumentItem[] = [
   {
     slNo: 8,
     title: "Self-Certification / DEO Certificate Submitted by the School",
-    pdfPath: null,
+    pdfPath: "/disclosures/self-certification.pdf",
   },
   {
     slNo: 9,
@@ -121,16 +121,26 @@ export const DOCUMENTS_INFO: DocumentItem[] = [
     title: "RTE Compliance",
     pdfPath: null,
   },
+  {
+    slNo: 11,
+    title: "Society Renewal & Managing Committee (2026-27)",
+    pdfPath: "/disclosures/society-renewal-certificate.pdf",
+  },
+  {
+    slNo: 12,
+    title: "Built-Up Area Certificate (Architect)",
+    pdfPath: "/disclosures/built-up-area-certificate.pdf",
+  },
 ];
 
 /**
  * Section C: Result and Academics (Appendix IX)
  */
 export const RESULT_AND_ACADEMICS_DOCS: DocumentItem[] = [
-  { slNo: 1, title: "Fee Structure of the School", pdfPath: null },
-  { slNo: 2, title: "Annual Academic Calendar", pdfPath: null },
-  { slNo: 3, title: "List of School Management Committee (SMC)", pdfPath: null },
-  { slNo: 4, title: "List of Parents Teachers Association (PTA) Members", pdfPath: null },
+  { slNo: 1, title: "Fee Structure of the School", pdfPath: "/disclosures/fee-structure-2026-27.pdf" },
+  { slNo: 2, title: "Annual Academic Calendar", pdfPath: "/disclosures/academic-calendar-2026-27.pdf" },
+  { slNo: 3, title: "List of School Management Committee (SMC)", pdfPath: "/disclosures/smc-list.pdf" },
+  { slNo: 4, title: "List of Parents Teachers Association (PTA) Members", pdfPath: "/disclosures/pta-list.pdf" },
   { slNo: 5, title: "Last Three-Year Result of the Board Examination", pdfPath: null },
 ];
 
@@ -144,11 +154,12 @@ export const CLASS_X_RESULTS: BoardResultRow[] = [
  * Section D: Staff (Teaching) (Appendix IX)
  */
 export const STAFF_DETAILS: StaffItem[] = [
-  { role: "Principal", details: "Dr. BARKHA RASHID SAYYAD (M.A. B.Ed. P.hD. (NET))", docPath: null },
-  { role: "Total Number of Teachers", details: "22", docPath: null },
-  { role: "PGT", details: "5", docPath: null },
-  { role: "TGT", details: "7", docPath: null },
+  { role: "Principal", details: "Dr. BARKHA RASHID SAYYAD (M.A. B.Ed. Ph.D. (NET))", docPath: null },
+  { role: "Total Number of Teachers", details: "22", docPath: "/disclosures/teaching-staff-details.pdf" },
+  { role: "PGT", details: "5", docPath: "/disclosures/teaching-staff-pgt.pdf" },
+  { role: "TGT", details: "7", docPath: "/disclosures/teaching-staff-tgt.pdf" },
   { role: "PRT", details: "5", docPath: null },
+  { role: "NTTC", details: "3", docPath: "/disclosures/teaching-staff-nttc.pdf" },
   { role: "Teachers Section Ratio", details: "14:1", docPath: null },
   { role: "Details of Special Educator", details: "Mrs. Rupali Santosh Butale", docPath: null },
   { role: "Details of Counsellor and Wellness Teacher", details: "Mr. Chetan Maruti Chavan", docPath: null },
@@ -189,4 +200,4 @@ export const FACILITY_MEDIA: FacilityMediaItem[] = [
 /**
  * Transfer Certificate (TC) Sample PDF
  */
-export const TC_SAMPLE_PDF: string | null = null;
+export const TC_SAMPLE_PDF: string | null = "/disclosures/tc-sample.pdf";

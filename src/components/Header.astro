@@ -7,19 +7,16 @@ const navLinks = [
 ];
 ---
 
-<!-- Header and Navigation Bar -->
+<!-- Header -->
 <header class="bg-white w-full border-b border-slate-100 md:border-b-0">
   <!-- School Logo and Name -->
   <div class="flex flex-row items-center justify-start md:justify-center gap-3 md:gap-4 px-4 py-2.5 md:p-4 max-w-6xl mx-auto">
     <img src="/images/logo.png" alt="School Logo" class="size-14 sm:size-20 md:size-32 shrink-0 md:mr-3" />
     <div class="text-left md:text-center flex flex-col min-w-0">
-      <span
-        class="text-[11px] sm:text-sm md:text-xl font-bold text-primary transition duration-300 truncate"
-        >Radhanand Educations Society's
+      <span class="text-[11px] sm:text-sm md:text-xl font-bold text-primary transition duration-300 truncate">
+        Radhanand Education Society's
       </span>
-      <h1
-        class="text-base sm:text-2xl md:text-4xl font-bold text-primary transition duration-300 leading-tight"
-      >
+      <h1 class="text-base sm:text-2xl md:text-4xl font-bold text-primary transition duration-300 leading-tight">
         Dnyandeep Vidyalaya Mangasuli
       </h1>
       <span class="text-[11px] sm:text-sm md:text-lg font-semibold md:font-bold pt-0.5 md:pt-2 text-gray-600">
@@ -29,9 +26,9 @@ const navLinks = [
   </div>
 </header>
 
-<nav class="sticky bg-gray-800 top-0 z-50 shadow-md w-full px-4 md:px-6 py-3 md:py-4">
-  <!-- Desktop Navigation Links -->
-  <div class="hidden md:flex space-x-8">
+<!-- Desktop Navigation Bar -->
+<nav class="hidden md:block sticky bg-gray-800 top-0 z-40 shadow-md w-full px-6 py-4">
+  <div class="flex space-x-8">
     {
       navLinks.map((link) => (
         <a
@@ -46,62 +43,110 @@ const navLinks = [
       ))
     }
   </div>
+</nav>
 
-  <!-- Mobile Menu Button -->
-  <div class="md:hidden flex items-center justify-between">
-    <span class="text-xs font-semibold uppercase tracking-wider text-gray-300">Menu</span>
+<!-- Mobile Floating Menu Button -->
+<button
+  id="mobile-menu-button"
+  type="button"
+  aria-label="Open navigation menu"
+  aria-expanded="false"
+  aria-controls="mobile-drawer"
+  class="md:hidden fixed bottom-5 left-5 z-40 w-14 h-14 rounded-full bg-slate-900/95 hover:bg-blue-700 text-white shadow-xl shadow-slate-950/40 border border-white/15 flex items-center justify-center transition-all duration-200 active:scale-95"
+>
+  <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+  </svg>
+</button>
+
+<!-- Mobile Drawer Backdrop -->
+<div
+  id="mobile-drawer-backdrop"
+  class="md:hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300"
+></div>
+
+<!-- Mobile Side Drawer -->
+<aside
+  id="mobile-drawer"
+  aria-label="Mobile Navigation"
+  class="md:hidden fixed top-0 left-0 z-50 h-full w-72 max-w-[82vw] bg-slate-900 text-white shadow-2xl transform -translate-x-full transition-transform duration-300 ease-out flex flex-col"
+>
+  <!-- Drawer Header -->
+  <div class="flex items-center justify-between px-5 py-4 border-b border-slate-800">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <img src="/images/logo.png" alt="School Logo" class="size-9 shrink-0 rounded-full bg-white p-0.5" />
+      <span class="text-sm font-bold text-white truncate">Dnyandeep Vidyalaya</span>
+    </div>
     <button
-      id="mobile-menu-button"
-      aria-label="Toggle navigation menu"
-      class="text-gray-200 focus:outline-none focus:text-white p-1"
+      id="mobile-drawer-close"
+      type="button"
+      aria-label="Close navigation menu"
+      class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition"
     >
-      <svg
-        class="h-6 w-6"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M4 6h16M4 12h16m-7 6h7"></path>
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
       </svg>
     </button>
   </div>
 
-  <!-- Mobile Menu (hidden by default) -->
-  <div id="mobile-menu" class="md:hidden hidden bg-gray-800 py-2 shadow-inner">
+  <!-- Drawer Links -->
+  <div class="flex-1 overflow-y-auto py-4 px-3 space-y-1.5">
     {
-      navLinks.map((link) => (
-        <a
-          href={link.href}
-          class:list={[
-            "block px-6 py-2 text-white hover:text-yellow-500 hover:underline underline-offset-6 font-medium transition duration-300 [&.active]:text-yellow-500 [&.active]:underline",
-            link.href === Astro.url.pathname ? "active" : "",
-          ]}
-        >
-          {link.text}
-        </a>
-      ))
+      navLinks.map((link) => {
+        const isActive = link.href === Astro.url.pathname;
+        return (
+          <a
+            href={link.href}
+            class:list={[
+              "flex items-center px-4 py-3 rounded-xl text-sm font-semibold transition duration-200",
+              isActive
+                ? "bg-blue-600 text-white shadow-xs"
+                : "text-slate-200 hover:bg-slate-800 hover:text-yellow-400",
+            ]}
+          >
+            {link.text}
+          </a>
+        );
+      })
     }
   </div>
-</nav>
+
+  <!-- Drawer Footer -->
+  <div class="px-5 py-4 border-t border-slate-800 text-xs text-slate-400 space-y-1">
+    <p class="font-semibold text-slate-200">Radhanand Education Society</p>
+    <p>Mangasuli, Tal: Kagwad, Dist: Belagavi</p>
+  </div>
+</aside>
 
 <script>
-  document
-    .getElementById("mobile-menu-button")
-    ?.addEventListener("click", function () {
-      const mobileMenu = document.getElementById("mobile-menu");
-      mobileMenu?.classList.toggle("hidden");
-    });
+  const menuBtn = document.getElementById("mobile-menu-button");
+  const closeBtn = document.getElementById("mobile-drawer-close");
+  const drawer = document.getElementById("mobile-drawer");
+  const backdrop = document.getElementById("mobile-drawer-backdrop");
 
-  // Close mobile menu when a link is clicked
-  const mobileMenuLinks = document.querySelectorAll("#mobile-menu a");
-  mobileMenuLinks.forEach((link) => {
-    link.addEventListener("click", function () {
-      document.getElementById("mobile-menu")?.classList.add("hidden");
-    });
+  function openDrawer() {
+    drawer?.classList.remove("-translate-x-full");
+    backdrop?.classList.remove("opacity-0", "pointer-events-none");
+    menuBtn?.setAttribute("aria-expanded", "true");
+    document.body.classList.add("overflow-hidden");
+  }
+
+  function closeDrawer() {
+    drawer?.classList.add("-translate-x-full");
+    backdrop?.classList.add("opacity-0", "pointer-events-none");
+    menuBtn?.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("overflow-hidden");
+  }
+
+  menuBtn?.addEventListener("click", openDrawer);
+  closeBtn?.addEventListener("click", closeDrawer);
+  backdrop?.addEventListener("click", closeDrawer);
+
+  document.querySelectorAll("#mobile-drawer a").forEach((link) => {
+    link.addEventListener("click", closeDrawer);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
   });
 </script>
