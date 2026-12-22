@@ -124,10 +124,15 @@ export const DOCUMENTS_INFO: DocumentItem[] = [
   {
     slNo: 11,
     title: "Society Renewal & Managing Committee (2026-27)",
-    pdfPath: "/disclosures/society-renewal-certificate.pdf",
+    pdfPath: "/disclosures/society-renewal-certificate-original.pdf",
   },
   {
     slNo: 12,
+    title: "Society Renewal & Managing Committee (2026-27) (English Translation)",
+    pdfPath: "/disclosures/society-renewal-certificate.pdf",
+  },
+  {
+    slNo: 13,
     title: "Built-Up Area Certificate (Architect)",
     pdfPath: "/disclosures/built-up-area-certificate.pdf",
   },
